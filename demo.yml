@@ -1,0 +1,22 @@
+name: "Ankit"       #this is key=value pair
+age: 25
+
+hobbies:            #this is object
+  - teaching         #this all three are list of value/ array item 
+  - playing cricket
+  - timepass
+
+work:               #this is also object
+full-time:          #this is also object but inner object
+name: Aadesh 
+designation: Software Engineer  # Key value pair
+
+task:
+  - python          #This all 4 are list
+  - devops
+  - aws
+  - docker
+
+parttime: 
+name: TWS
+designation: support

@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Service
+
+metadata: 
+  name: nginx-service
+  namespace: nginx-ns
+
+spec:
+  selector:
+    app: nginx
+  ports:
+      - protocol: TCP
+        port: 82                    # cluster / host port [Service]
+        targetPort: 80              #Container Port
+
+
+
